@@ -1,7 +1,7 @@
 # OnionDeluxe Public Area
 
 Presentation and portfolio material for a wider audience.  
-_&copy; 2025 Daniel Zagar_
+_&copy; 2026 Daniel Zagar_
 
 
 ## Portfolio
